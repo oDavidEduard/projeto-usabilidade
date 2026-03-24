@@ -1,0 +1,62 @@
+<DOCTYPE html>
+<html lang="pt_BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Site</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <header>
+            <h1 id="tituloprincipal">Dupla do Barulho</h1>
+            <p id="apresentação">Sistemas de Informação</p>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="sobre" class="container">
+            <h2 id="titulosobre">Sobre</h2>
+            <p id="sobrenos">Sejam bem vindos a nossa pagina de apresentação, nosso grupo é composto pelos membros Pedro Teles e David Nunes, nesta pagina apresentamos um pouco sobre cada membro, alguns dos nossos projetos e meios de contato.</p>
+        </section>
+
+        <section id="projetos" class="container">
+            <h2 id="titulopro">Nossos projetos</h2>
+            <div class="my_projects_div">
+                <div class="project_div" onclick="window.location.href='projeto1.html'" style="cursor: pointer;">
+                    <h3 id="titulopro">DinDin App</h3>
+                    <p id="projeto">O DinDin é um aplicativo móvel de controle financeiro inteligente. Diferente de planilhas comuns, ele utiliza Inteligência Artificial para prever seus gastos futuros, ajudando você a manter suas contas no azul. Clique para ver fotos</p>
+                </div>
+                <div class="project_div" onclick="window.location.href='projeto2.html'" style="cursor: pointer;">
+                    <h3 id="titulopro">Mini Twitter</h3>
+                    <p id="projeto">O Mini Twitter Clone é um projeto que simula as principais funcionalidades de uma rede social moderna, inspirado no Twitter. Clique para ver fotos</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="container">
+            <h2 id="contato">Entre em contato</h2>
+            <form>
+                <label id="contato">Nome:</label>
+                <input id="caixatexto" type="text" required>
+                </br>
+
+                <label id="contato">E-mail:</label>
+                <input id="caixatexto" type="email" required></br>
+                
+                <label id="contato">Mensagem:</label>
+                <textarea id="caixatexto" required></textarea>
+
+                <button id="caixatexto" type="submit">Enviar</button>
+            </form>
+        </section>
+        
+        <footer>
+            <p id="rodape">© 2026 - David Nunes e Pedro Teles</p>
+        </footer>
+    </body>
+</html>

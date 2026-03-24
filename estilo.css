@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: #353334;
+}
+#tituloprincipal {
+    color: rgb(214, 210, 210);
+    text-align: center;
+}
+header{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#apresentação {
+    color: rgb(214, 210, 210);
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #3498db;
+    color: white;
+}
+
+.container{
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+#sobrenos{
+    color: rgb(214, 210, 210);
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+#projeto {
+    color: rgb(214, 210, 210);
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+
+.my_projects_div{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project_div{
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.project_div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+ul {
+    color: rgb(214, 210, 210);
+    font-size: 1.5rem;
+}
+#titulopro {
+    color: rgb(214, 210, 210);
+    padding: 15px;
+}
+#titulosobre {
+    color: rgb(214, 210, 210);
+}
+li {
+    color: rgb(214, 210, 210);
+}
+#rodape {
+    color: rgb(214, 210, 210);
+    text-align: center;
+}
+#contato {
+    color: rgb(214, 210, 210);
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+#caixatexto {
+    font-size: 0.5rem;
+    line-height: 1.6;
+    font-family: inherit;
+    padding: 10px 30px; 
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: inline-block;
+    text-decoration: none;
+    max-width: 50%;
+    margin: 20px auto;
+    text-align: center;
+    vertical-align: middle;
+} 
+
+#projeto1 img {
+    width: 90%;
+    max-width: 1500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+#projeto2 img {
+    width: 90%;
+    max-width: 1500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
